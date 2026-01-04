@@ -1,0 +1,35 @@
+name: fake_store_app
+description:
+publish_to:
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Networking
+  dio: ^5.9.0
+  cupertino_icons: ^1.0.8
+  # State Management
+  flutter_bloc: ^9.1.1
+  #dependency_injection_flutter:
+  get_it: ^9.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+
